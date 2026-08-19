@@ -6,3 +6,4 @@
 - 2026-07-29: clean up unused imports
 - 2026-07-30: reduce contract size
 - 2026-07-30: add pinata upload helper
+- 2026-08-19: optimize tokenURI loop
